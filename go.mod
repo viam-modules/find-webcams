@@ -4,7 +4,7 @@ go 1.26.10
 
 require (
 	github.com/pion/mediadevices v0.10.1
-	go.viam.com/rdk v1.17.0
+	go.viam.com/rdk v1.18.0
 	go.viam.com/test v1.2.5
 )
 
